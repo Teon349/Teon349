@@ -2,7 +2,8 @@
 
 ```
 commit 7Ius6riw7KCV7YOE7IOd (root commit)
-Date: 2003-04-09
+Author: Parents
+Date:   2003-04-09
 
     Initial commit
 ```
